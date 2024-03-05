@@ -1,1 +1,1 @@
-Welcome to the ASD wiki!
+Dibuat untuk memenuhi tugas Algoritma Struktur Data
