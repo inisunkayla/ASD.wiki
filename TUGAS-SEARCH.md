@@ -20,6 +20,6 @@ Jumlah pengecekan maksimum akan sama dengan elemen yang ada di list disebut **Li
 Notasi khusus yang bisa digunakan untuk mendeskripsikan seberapa cepat algoritma berjalan. Setelah dilakukan studi kasus, diketahui bahwa Binary Search akan berjalan lebih cepat dibanding Simple Search. Daftar Big O Notation dari yang tercepat sama yang terlama:
 1. Log Time = O(log n), contoh Binary Search
 2. Linear Time = O(n), contoh Simple Search
-3. O(²logn), contoh Quick Sort
+3. O(nlogn), contoh Quick Sort
 4. O(n²), contoh Selection Sort
 5. O(n!), algoritma yang sangat lambat sekali
