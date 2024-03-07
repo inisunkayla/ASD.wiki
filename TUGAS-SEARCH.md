@@ -21,5 +21,5 @@ Notasi khusus yang bisa digunakan untuk mendeskripsikan seberapa cepat algoritma
 1. Log Time = O(log n), contoh Binary Search
 2. Linear Time = O(n), contoh Simple Search
 3. O(²logn), contoh Quick Sort
-4. O(n**2), contoh Selection Sort
+4. O(n²), contoh Selection Sort
 5. O(n!), algoritma yang sangat lambat sekali
